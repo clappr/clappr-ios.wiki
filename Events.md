@@ -1,5 +1,3 @@
-# Events
-
 You can find public events on `Events` enum and listed bellow:
 
 Name |  Description |
