@@ -1,4 +1,5 @@
-You can find public events on `Events` enum and listed bellow:
+## Events
+You can find public events on `Events` enum.
 
 Name |  Description |
 -----|--------------|
@@ -26,3 +27,13 @@ requestPosterUpdate|Request to update poster.
 willUpdatePoster|Will update poster image.
 didUpdatePoster|Did update poster image.
 error|Player or media error detected. `userInfo` can contain the error that caused the event.
+
+## How to use
+
+Below there is an example that shows how to listen the player events
+
+```swift
+player.on(Event.playing) { userInfo in
+    print("on Play")
+}
+```
