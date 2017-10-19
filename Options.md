@@ -1,11 +1,49 @@
-Parameter |  Type | Description |
-----------|-------|-------------|
-`kAutoPlay` | Boolean | Define wether video should play automatically, default is `false` |
-`kFullscreen`| Boolean | Define wether video should start in fullscreen mode. Default is `false` |
-`kFullscreenDisabled` | Boolean | Enable/disable full screen icon on media control |
-`kMediaControl` | Object | Sets external Media Control |
-`kMimeType` | String | Sets mime-type related with the media |
-`kPlaybackNotSupportedMessage` | String | Sets message to be displayed if the player can not play a sourceURL |
-`kPosterUrl` | String  | Sets poster image URL to video |
-`kSourceUrl` | String  | Sets video URL |
-`kStartAt` | Double | Sets starting point for video, in seconds |
+## Options
+Parameter |  Type | Default Value | Description |
+----------|-------|-------------|-------------|
+`kAutoPlay` | Boolean | `false` | Define wether video should play automatically |
+`kFullscreen`| Boolean | `false` | Define wether video should start in fullscreen mode. This option doesnt work when `kFullscreenByApp` is enable |
+`kFullscreenDisabled` | Boolean | `false` | Enable/disable full screen icon on media control |
+`kFullscreenByApp ` | Boolean | `false` | If you want to pass the control of fullscreen to the application, a `event(Event.requestFullscreen and Event.exitFullscreen)` is throw when user request's the control of fullscreen. When this options is `true`, the player doesnt set the layout to landscape fullscreen |
+`kMediaControl` | Object |  | Sets external Media Control by passing the type of your class. `ex: YourCustomControl.self`|
+`kMimeType` | String |  | Sets mime-type related with the media if you need to use a url without extension. |
+`kPlaybackNotSupportedMessage` | String |  | Sets message to be displayed if the player can not play a sourceURL |
+`kPosterUrl` | String |  | Sets poster image URL to video. It will appear before the video starts, disappear on play and go back when video finishes. |
+`kSourceUrl` | String |  | Sets video source URL |
+`kStartAt` | Double | `0` | Sets starting position for video, in seconds |
+
+## How to use
+
+To add plugins parameters use the options parameter on constructor:
+
+```Swift
+let options = [key : value]
+let player = Player(options: options)
+```
+
+Example:
+
+```Swift
+let options = [
+	kSourceUrl : "http://clappr.io/	 highline.mp4",
+	pluginParameter1: "value1",
+  	pluginParameter2: true]
+let player = Player(options: options)
+```
+
+***
+
+##### Fullscreen controled by app
+Below there is a example of how to catch events when user requests fullscreen
+
+```swift
+player.on(Event.requestFullscreen) { _ in 
+    // You must inform the player when the application changes the screen state
+    player.setFullscreen(true)
+}
+player.on(Event.exitFullscreen) { _ in 
+    // You must inform the player when the application changes the screen state
+    player.setFullscreen(false)
+}
+```
+You need to use `player.setFullscreen(true)` wether you set the player to fullscreen layout and `player.setFullscreen(false)` when player is on embed state.
