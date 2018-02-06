@@ -18,6 +18,9 @@ willPause|Will change to PAUSE state.|✔|✔
 didPause|Did change to PAUSE state.|✔|✔
 willStop|Will change to STOP state.|✔|✔
 didStop|Did change to STOP state.|✔|✔
+seek|This event has been deprecated. Instead, use willSeek and didSeek.|✔|✔
+willSeek|Player will start a seek to a part of the video.|✔|✔
+didSeek|Player did seek to a part of the video.|✔|✔
 airPlayStatusUpdate|Did update Air Play external playback.|✔|✔
 requestFullscreen|Player is requesting to enter fullscreen.|✔|
 exitFullscreen|Player is requesting to exit fullscreen.|✔|
