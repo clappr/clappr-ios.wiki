@@ -18,7 +18,6 @@ willPause|Will change to PAUSE state.|✔|✔
 didPause|Did change to PAUSE state.|✔|✔
 willStop|Will change to STOP state.|✔|✔
 didStop|Did change to STOP state.|✔|✔
-seek|This event has been deprecated. Instead, use willSeek and didSeek.|✔|✔
 willSeek|Player will start a seek to a part of the video.|✔|✔
 didSeek|Player did seek to a part of the video.|✔|✔
 airPlayStatusUpdate|Did update Air Play external playback.|✔|✔
@@ -27,6 +26,7 @@ exitFullscreen|Player is requesting to exit fullscreen.|✔|
 willUpdatePoster|Will update poster image.|✔|
 didUpdatePoster|Did update poster image.|✔|
 error|Player or media error detected. `userInfo` can contain the error that caused the event.|✔|✔
+seek|This event has been deprecated. Instead, use willSeek and didSeek.|✔|✔
 
 ## How to use
 
