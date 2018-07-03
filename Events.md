@@ -27,7 +27,8 @@ willUpdatePoster|Will update poster image.|✔|
 didUpdatePoster|Did update poster image.|✔|
 error|Player or media error detected. `userInfo` can contain the error that caused the event.|✔|✔
 seek|This event has been deprecated. Instead, use willSeek and didSeek.|✔|✔
-
+supportDVR|The current live media being played supports DVR |✔|✔
+usingDVR| The current live media being played is using the DVR |✔|✔
 ## How to use
 
 Below there is an example that shows how to listen the player events
