@@ -11,7 +11,7 @@ Parameter |  Type | Default Value | Description |
 `kPlaybackNotSupportedMessage` | String |  | Sets message to be displayed if the player can not play a sourceURL |
 `kPosterUrl` | String |  | Sets poster image URL to video. It will appear before the video starts, disappear on play and go back when video finishes. |
 `kStartAt` | Double | `0` | Sets starting position for video, in seconds |
-`kMinDvrSize` | Double | 60 | Sets the minimum dvr size in order to enable dvr support |  
+`kMinDvrSize` | Double | `60` | Sets the minimum dvr size in order to enable dvr support |  
 
 ## How to use
 
