@@ -29,6 +29,7 @@ error|Player or media error detected. `userInfo` can contain the error that caus
 seek|This event has been deprecated. Instead, use willSeek and didSeek.|✔|✔
 supportDVR|The current live media being played supports DVR |✔|✔
 usingDVR| The current live media being played is using the DVR |✔|✔
+didUpdateOptions| The options has changed |✔|
 ## How to use
 
 Below there is an example that shows how to listen the player events
