@@ -41,7 +41,7 @@ let player = Player(options: options)
 You can also change options when the player is already initiated. To do so you must use the method `configure`. Here's an example:
 
 ```swift
-.player.configure(options: [
+player.configure(options: [
                 kSourceUrl: "http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
                 kPosterUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Big_Buck_Bunny_4K.webm/310px-seek%3D116-Big_Buck_Bunny_4K.webm.jpg",
                 kMediaControl: true
