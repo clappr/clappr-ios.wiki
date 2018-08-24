@@ -7,8 +7,10 @@ bufferUpdate|Media buffer percentage updated.|✔|✔
 positionUpdate|Media position updated.|✔|✔
 ready|Player is ready for playback.|✔|✔
 stalled|Changed to STALLED state.|✔|✔
-didUpdateAudioSource|Audio source was changed.|✔|✔
-didUpdateSubtitleSource	|Subtitle source was changed.|✔|✔
+audioAvailable |Audio source is available and ready.|✔|✔
+subtitleAvailable |Subtitle source is available and ready.|✔|✔
+audioSelected |Audio source was selected.|✔|✔
+subtitleSelected |Subtitle source was selected.|✔|✔
 disableMediaControl|Media control exhibition was disabled.|✔|✔
 enableMediaControl|Media control exhibition was enabled.|✔|✔
 didComplete|Media playback was completed.|✔|✔
