@@ -1,4 +1,4 @@
-## Events
+## Playback events
 You can find public events on `Events` enum.
 
 Name |  Description | iOS | tvOS |
@@ -39,5 +39,21 @@ Below there is an example that shows how to listen the player events
 ```swift
 player.on(Event.playing) { userInfo in
     print("on Play")
+}
+```
+
+## Core events
+Name |  Description | iOS | tvOS |
+-----|--------------|-----|------|
+willHideMediaControl|Media control will be hide.|✔|
+didHideMediaControl|Media control is hidden.|✔|
+willShowMediaControl|Media control will be show.|✔|
+didShowMediaControl|Media control is visible.|✔|
+
+Below there is an example that shows how to listen to core events
+
+```swift
+core.on(Event.didShowMediaControl.rawValue) { userInfo in
+    print("didShowMediaControl")
 }
 ```
