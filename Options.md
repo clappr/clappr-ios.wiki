@@ -12,6 +12,8 @@ Parameter |  Type | Default Value | Description |
 `kPosterUrl` | String |  | Sets poster image URL to video. It will appear before the video starts, disappear on play and go back when video finishes. |
 `kStartAt` | Double | `0` | Sets starting position for video, in seconds. Ignored for Live Videos. |
 `kMinDvrSize` | Double | `60` | Sets the minimum dvr size in seconds in order to enable dvr support |  
+`kDefaultSubtitle` | String |  | Sets default subtitle language. |
+`kDefaultAudioSource` | String |  | Sets default audio language. |
 
 ## How to use
 
