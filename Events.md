@@ -3,14 +3,14 @@ You can find public events on `Events` enum.
 
 Name |  Description | iOS | tvOS |
 -----|--------------|-----|------|
-bufferUpdate|Media buffer percentage updated.|✔|✔
-positionUpdate|Media position updated.|✔|✔
+didUpdateBuffer|Media buffer percentage updated.|✔|✔
+didUpdatePosition|Media position updated.|✔|✔
 ready|Player is ready for playback.|✔|✔
-stalled|Changed to STALLED state.|✔|✔
-audioAvailable |Audio source is available and ready.|✔|✔
-subtitleAvailable |Subtitle source is available and ready.|✔|✔
-audioSelected |Audio source was selected.|✔|✔
-subtitleSelected |Subtitle source was selected.|✔|✔
+stalling|Changed to STALLED state.|✔|✔
+didFindAudio|Audio source is available and ready.|✔|✔
+didFindSubtitle|Subtitle source is available and ready.|✔|✔
+didSelectAudio|Audio source was selected.|✔|✔
+didSelectSubtitle|Subtitle source was selected.|✔|✔
 disableMediaControl|Media control exhibition was disabled.|✔|✔
 enableMediaControl|Media control exhibition was enabled.|✔|✔
 didComplete|Media playback was completed.|✔|✔
@@ -22,13 +22,12 @@ willStop|Will change to STOP state.|✔|✔
 didStop|Did change to STOP state.|✔|✔
 willSeek|Player will start a seek to a part of the video.|✔|✔
 didSeek|Player did seek to a part of the video.|✔|✔
-airPlayStatusUpdate|Did update Air Play external playback.|✔|✔
+didUpdateAirPlayStatus|Did update Air Play external playback.|✔|✔
 requestFullscreen|Player is requesting to enter fullscreen.|✔|
 exitFullscreen|Player is requesting to exit fullscreen.|✔|
 willUpdatePoster|Will update poster image.|✔|
 didUpdatePoster|Did update poster image.|✔|
 error|Player or media error detected. `userInfo` can contain the error that caused the event.|✔|✔
-seek|This event has been deprecated. Instead, use willSeek and didSeek.|✔|✔
 supportDVR|The current live media being played supports DVR |✔|✔
 usingDVR| The current live media being played is using the DVR |✔|✔
 didUpdateOptions| The options has changed |✔|
