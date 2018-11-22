@@ -56,3 +56,20 @@ core.on(Event.didShowMediaControl.rawValue) { userInfo in
     print("didShowMediaControl")
 }
 ```
+
+## Container events
+Name |  Description | iOS | tvOS |
+-----|--------------|-----|------|
+willLoadSource |The source will be loaded.|✔|✔
+didLoadSource |The source was loaded and the playback was created, but it does not mean that the video can be played.|✔|✔
+didNotLoadSource |The source could not be loaded and playback was not created.|✔|✔
+willChangePlayback |Playback will change.|✔|✔
+didChangePlayback |Playback did change.|✔|✔
+
+Below there is an example that shows how to listen to container events
+
+```swift
+container.on(Event.didLoadSource.rawValue) { userInfo in
+    print("didLoadSource")
+}
+```
