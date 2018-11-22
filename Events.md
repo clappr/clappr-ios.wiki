@@ -54,10 +54,10 @@ willChangeActiveContainer |The active container will be changed.|✔|✔
 didChangeActiveContainer |The active container did change.|✔|✔
 willChangeActivePlayback |The active playback will be changed.|✔|✔
 didChangeActivePlayback |The active playback did change.|✔|✔
-willEnterFullscreen |Player will enter in fullscreen mode.|✔|✔
-didEnterFullscreen |Player did enter in fullscreen mode.|✔|✔
-willExitFullscreen |Player will exit fullscreen mode.|✔|✔
-didExitFullscreen |Player did exit fullscreen mode.|✔|✔
+willEnterFullscreen |Player will enter in fullscreen mode.|✔|
+didEnterFullscreen |Player did enter in fullscreen mode.|✔|
+willExitFullscreen |Player will exit fullscreen mode.|✔|
+didExitFullscreen |Player did exit fullscreen mode.|✔|
 
 Below there is an example that shows how to listen to core events
 
