@@ -2,7 +2,6 @@
 Parameter |  Type | Default Value | Description |
 ----------|-------|-------------|-------------|
 `kSourceUrl` | String |  | Sets video source URL |
-`kAutoPlay` | Boolean | `false` | Define wether video should play automatically |
 `kFullscreen`| Boolean | `false` | Define wether video should start in fullscreen mode. This option doesnt work when `kFullscreenByApp` is enable |
 `kFullscreenDisabled` | Boolean | `false` | Enable/disable full screen icon on media control |
 `kFullscreenByApp ` | Boolean | `false` | If you want to pass the control of fullscreen to the application, a `event(Event.requestFullscreen and Event.exitFullscreen)` is throw when user request's the control of fullscreen. When this options is `true`, the player doesnt set the layout to landscape fullscreen |
