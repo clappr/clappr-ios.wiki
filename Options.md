@@ -9,7 +9,7 @@ Parameter |  Type | Default Value | Description |
 `kMimeType` | String |  | Sets mime-type related with the media if you need to use a url without extension. |
 `kPlaybackNotSupportedMessage` | String |  | Sets message to be displayed if the player can not play a sourceURL |
 `kPosterUrl` | String |  | Sets poster image URL to video. It will appear before the video starts, disappear on play and go back when video finishes. |
-`kStartAt` | Double | `0` | Sets starting position for video, in seconds. Ignored for Live Videos. |
+`kStartAt` | Double | `0.0` | Sets starting position for video, in seconds. Ignored for Live Videos. |
 `kMinDvrSize` | Double | `60` | Sets the minimum dvr size in seconds in order to enable dvr support |  
 `kDefaultSubtitle` | String |  | Sets default subtitle language. |
 `kDefaultAudioSource` | String |  | Sets default audio language. |
