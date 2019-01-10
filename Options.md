@@ -13,7 +13,7 @@ Parameter |  Type | Default Value | Description |
 `kMinDvrSize` | Double | `60` | Sets the minimum dvr size in seconds in order to enable dvr support |  
 `kDefaultSubtitle` | String |  | Sets default subtitle language. |
 `kDefaultAudioSource` | String |  | Sets default audio language. |
-`kMediaControlPluginsOrder` | [String] |  | Set the order of media control plugins in the same panel. Example: ["pluginA", "pluginB"] |
+`kMediaControlPluginsOrder` | [String] |  | Set the order of media control plugins in the same panel. Make sure to use the plugin name specified. Example: ["pluginA", "pluginB"] |
 
 ## How to use
 
