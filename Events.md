@@ -58,6 +58,10 @@ willEnterFullscreen |Player will enter in fullscreen mode.|✔|
 didEnterFullscreen |Player did enter in fullscreen mode.|✔|
 willExitFullscreen |Player will exit fullscreen mode.|✔|
 didExitFullscreen |Player did exit fullscreen mode.|✔|
+willShowModal |A modal plugin will be displayed.|✔|✔
+didShowModal |A modal plugin is displayed.|✔|✔
+willHideModal |A modal plugin will be dismissed.|✔|✔
+didHideModal |A modal plugin is dismissed.|✔|✔
 
 Below there is an example that shows how to listen to core events
 
