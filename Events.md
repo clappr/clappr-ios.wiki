@@ -79,6 +79,7 @@ didLoadSource |The source was loaded and the playback was created, but it does n
 didNotLoadSource |The source could not be loaded and playback was not created.|✔|✔
 willChangePlayback |Playback will change.|✔|✔
 didChangePlayback |Playback did change.|✔|✔
+didResize |Container did resize.|✔|✔
 
 Below there is an example that shows how to listen to container events
 
