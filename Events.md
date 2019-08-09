@@ -31,6 +31,8 @@ error|Player or media error detected. `userInfo` can contain the error that caus
 didChangeDvrAvailability |The current live media being played supports DVR |✔|✔
 didChangeDvrStatus | The current live media being played is using the DVR |✔|✔
 didUpdateOptions| The options has changed |✔|
+didUpdateBitrate| The bitrate was changed |✔|✔
+
 ## How to use
 
 Below there is an example that shows how to listen the player events
