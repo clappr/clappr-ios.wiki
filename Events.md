@@ -64,6 +64,13 @@ willShowModal |A modal plugin will be displayed.|✔|✔
 didShowModal |A modal plugin is displayed.|✔|✔
 willHideModal |A modal plugin will be dismissed.|✔|✔
 didHideModal |A modal plugin is dismissed.|✔|✔
+requestPadding |A bottom padding at the bottom of MediaControl was requested.|✔|
+showDrawerPlugin |Request to show a drawer plugin.|✔|
+willShowDrawerPlugin |A drawer plugin will be displayed.|✔|
+didShowDrawerPlugin |A drawer plugin was displayed.|✔|
+hideDrawerPlugin |Request to hide a drawer plugin.|✔|
+willHideDrawerPlugin |A drawer plugin will be dismissed.|✔|
+didHideDrawerPlugin |A drawer plugin was dismissed.|✔|
 
 Below there is an example that shows how to listen to core events
 
